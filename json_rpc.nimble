@@ -27,7 +27,7 @@ requires "nim >= 2.2.14",
          "stew >= 0.6.4",
          "stint >= 0.9.0",
          "unittest2 >= 0.2.0",
-         "websock >= 0.2.1 & < 0.5.0"
+         "https://github.com/nitely/nim-websock#f2816a3eeef8b535b9302e97dce12953158d7865"
 
 let nimc = getEnv("NIMC", "nim") # Which nim compiler to use
 let lang = getEnv("NIMLANG", "c") # Which backend (c/cpp/js)
