@@ -16,10 +16,10 @@
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA3XAAAN1wFCKJt4AAAAB3RJTUUH4QQQEwksSS9ZWwAAAk1JREFUWMPtll2ITVEUx39nn/O7Y5qR8f05wtCUUr6ZIS++8pEnkZInPImneaCQ5METNdOkeFBKUhMPRIkHKfEuUZSUlGlKPN2TrgfncpvmnntnmlEyq1Z7t89/rf9a6+y99oZxGZf/XeIq61EdtgKXgdXA0xrYAvBjOIF1AI9zvjcC74BSpndrJPkBWDScTF8Aa4E3wDlgHbASaANmVqlcCnwHvgDvgVfAJ+AikAAvgfVZwLnSVZHZaOuKoQi3ZOMi4NkYkpe1p4J7A8BpYAD49hfIy/oqG0+hLomiKP2L5L+1ubn5115S+3OAn4EnwBlgMzCjyt6ZAnQCJ4A7wOs88iRJHvw50HoujuPBoCKwHWiosy8MdfZnAdcHk8dxXFJ3VQbQlCTJvRBCGdRbD4M6uc5glpY3eAihpN5S5w12diSEcCCEcKUO4ljdr15T76ur1FDDLIQQ3qv71EdDOe3Kxj3leRXyk+pxdWnFWod6Wt2bY3de3aSuUHcPBVimHs7mK9WrmeOF6lR1o9qnzskh2ar2qm1qizpfXaPeVGdlmGN5pb09qMxz1Xb1kLqgzn1RyH7JUXW52lr5e/Kqi9qpto7V1atuUzfnARrV7jEib1T76gG2qxdGmXyiekkt1GswPTtek0aBfJp6YySGBfWg2tPQ0FAYgf1stUfdmdcjarbYJEniKIq6gY/Aw+zWHAC+p2labGpqiorFYgGYCEzN7oQdQClN07O1/EfDyGgC0ALMBdYAi4FyK+4H3gLPsxfR1zRNi+NP7nH5J+QntnXe5B5mpfQAAAAASUVORK5CYII=">
 
 <!-- CSS -->
-<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.2.12">
+<link rel="stylesheet" type="text/css" href="../nimdoc.out.css?v=2.4.4">
 
 <!-- JS -->
-<script type="text/javascript" src="../dochack.js?v=2.2.12"></script>
+<script type="text/javascript" src="../dochack.js?v=2.4.4"></script>
 </head>
 <body>
   <div class="document" id="documentId">
@@ -31,28 +31,34 @@
       <div class="row">
   <div class="three columns">
     <div class="theme-select-wrapper">
-      <label for="theme-select">Theme:&nbsp;</label>
-      <select id="theme-select" onchange="setTheme(this.value)">
-        <option value="auto">🌗 Match OS</option>
-        <option value="dark">🌑 Dark</option>
-        <option value="light">🌕 Light</option>
-      </select>
-    </div>
+  <label for="theme-select">Theme:&nbsp;</label>
+  <select id="theme-select" onchange="setTheme(this.value)">
+    <option value="auto">🌗 Match OS</option>
+    <option value="dark">🌑 Dark</option>
+    <option value="light">🌕 Light</option>
+  </select>
+</div>
+
     <div id="global-links">
-      <ul class="simple">
-        <li><a id="indexLink" href="../theindex.html">Index</a></li>
-      </ul>
-    </div>
-    <div id="searchInputDiv">
-      Search: <input type="search" id="searchInput" oninput="search()"/>
-    </div>
-    <div>
-      Group by:
-      <select onchange="groupBy(this.value)">
-        <option value="section">Section</option>
-        <option value="type">Type</option>
-      </select>
-    </div>
+  
+  <ul class="simple">
+  <li><a id="indexLink" href="../theindex.html">Index</a></li>
+</ul>
+
+</div>
+
+      <div id="searchInputDiv">
+  Search: <input type="search" id="searchInput" oninput="search()"/>
+</div>
+
+    <div class="search-groupby">
+  Group by:
+  <select onchange="groupBy(this.value)">
+    <option value="section">Section</option>
+    <option value="type">Type</option>
+  </select>
+</div>
+
     <ul class="simple simple-toc" id="toc-list">
   <li>
   <details open>
@@ -397,8 +403,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/serialization-0.5.4-6a75be38ab6c8a5d49108a54b494ff70d68ea011/serialization/formats.nim#L77" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/serialization-0.5.4-6a75be38ab6c8a5d49108a54b494ff70d68ea011/serialization/formats.nim#L77" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/serialization-0.5.5-a5eadb19d36b85e3e712c98990476d7d1445f88b/serialization/formats.nim#L77" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/serialization-0.5.5-a5eadb19d36b85e3e712c98990476d7d1445f88b/serialization/formats.nim#L77" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -776,8 +782,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L404" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L404" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L409" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L409" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -800,8 +806,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L361" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L361" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L366" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L366" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -836,8 +842,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L461" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L461" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L466" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L466" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -848,8 +854,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L315" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L315" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L320" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L320" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -860,8 +866,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L327" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L327" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L332" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L332" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -874,8 +880,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L476" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L476" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L481" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L481" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -888,8 +894,8 @@
   <dd>
     
     Check if a type has automatic serialization flag.
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/serialization-0.5.4-6a75be38ab6c8a5d49108a54b494ff70d68ea011/serialization/flavor_auto_serialization.nim#L68" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/serialization-0.5.4-6a75be38ab6c8a5d49108a54b494ff70d68ea011/serialization/flavor_auto_serialization.nim#L68" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/serialization-0.5.5-a5eadb19d36b85e3e712c98990476d7d1445f88b/serialization/flavor_auto_serialization.nim#L68" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/serialization-0.5.5-a5eadb19d36b85e3e712c98990476d7d1445f88b/serialization/flavor_auto_serialization.nim#L68" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -903,8 +909,8 @@
   <dd>
     
     Check whether a type or its parent type class have automatic serialization flag.
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/serialization-0.5.4-6a75be38ab6c8a5d49108a54b494ff70d68ea011/serialization/flavor_auto_serialization.nim#L53" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/serialization-0.5.4-6a75be38ab6c8a5d49108a54b494ff70d68ea011/serialization/flavor_auto_serialization.nim#L53" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/serialization-0.5.5-a5eadb19d36b85e3e712c98990476d7d1445f88b/serialization/flavor_auto_serialization.nim#L53" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/serialization-0.5.5-a5eadb19d36b85e3e712c98990476d7d1445f88b/serialization/flavor_auto_serialization.nim#L53" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -939,8 +945,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L304" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L304" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L309" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L309" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -958,8 +964,8 @@
   <dd>
     
     Enable or disable all builtin serialization.
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L130" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L130" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L120" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L120" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -971,8 +977,8 @@
   <dd>
     
     Set all supported primitives automatic serialization flag.
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L21" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L21" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L21" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L21" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -985,8 +991,8 @@
   <dd>
     
     Set a single type's automatic serialization flag.
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L19" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L19" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L19" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L19" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -999,8 +1005,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L107" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L107" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L98" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L98" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1012,8 +1018,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L118" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L118" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L109" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L109" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1025,8 +1031,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L122" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L122" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L113" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L113" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1035,8 +1041,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L125" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L125" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L116" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L116" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1048,8 +1054,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L116" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L116" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L107" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L107" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1061,8 +1067,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L117" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L117" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L108" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L108" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1074,8 +1080,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L119" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L119" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L110" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L110" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1087,8 +1093,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L115" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L115" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L106" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L106" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1100,8 +1106,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L98" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.0-6f94d86e67f3ede9f3dda2af20ef7fe4d4430bfc/json_serialization/format.nim#L98" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L96" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/json_serialization-0.5.1-cbfdff6f245ea6764c28fb213f70b644dae74376/json_serialization/format.nim#L96" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1113,8 +1119,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/serialization-0.5.4-6a75be38ab6c8a5d49108a54b494ff70d68ea011/serialization/formats.nim#L80" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/serialization-0.5.4-6a75be38ab6c8a5d49108a54b494ff70d68ea011/serialization/formats.nim#L80" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/serialization-0.5.5-a5eadb19d36b85e3e712c98990476d7d1445f88b/serialization/formats.nim#L80" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/serialization-0.5.5-a5eadb19d36b85e3e712c98990476d7d1445f88b/serialization/formats.nim#L80" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1126,8 +1132,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/serialization-0.5.4-6a75be38ab6c8a5d49108a54b494ff70d68ea011/serialization/formats.nim#L78" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/serialization-0.5.4-6a75be38ab6c8a5d49108a54b494ff70d68ea011/serialization/formats.nim#L78" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/serialization-0.5.5-a5eadb19d36b85e3e712c98990476d7d1445f88b/serialization/formats.nim#L78" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/serialization-0.5.5-a5eadb19d36b85e3e712c98990476d7d1445f88b/serialization/formats.nim#L78" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1172,8 +1178,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/serialization-0.5.4-6a75be38ab6c8a5d49108a54b494ff70d68ea011/serialization/formats.nim#L104" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/serialization-0.5.4-6a75be38ab6c8a5d49108a54b494ff70d68ea011/serialization/formats.nim#L104" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/serialization-0.5.5-a5eadb19d36b85e3e712c98990476d7d1445f88b/serialization/formats.nim#L101" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/serialization-0.5.5-a5eadb19d36b85e3e712c98990476d7d1445f88b/serialization/formats.nim#L101" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1198,8 +1204,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L499" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L499" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L504" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L504" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1212,8 +1218,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L493" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L493" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L498" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L498" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1225,8 +1231,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/serialization-0.5.4-6a75be38ab6c8a5d49108a54b494ff70d68ea011/serialization/formats.nim#L79" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/serialization-0.5.4-6a75be38ab6c8a5d49108a54b494ff70d68ea011/serialization/formats.nim#L79" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/../../../.nimble/pkgs2/serialization-0.5.5-a5eadb19d36b85e3e712c98990476d7d1445f88b/serialization/formats.nim#L79" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/../../../.nimble/pkgs2/serialization-0.5.5-a5eadb19d36b85e3e712c98990476d7d1445f88b/serialization/formats.nim#L79" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1239,8 +1245,8 @@
   <dd>
     
     
-    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L486" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L486" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/status-im/nim-json-rpc/tree/master/json_rpc/private/jrpc_sys.nim#L491" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/status-im/nim-json-rpc/edit/devel/json_rpc/private/jrpc_sys.nim#L491" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1299,7 +1305,7 @@
       <div class="twelve-columns footer">
         <span class="nim-sprite"></span>
         <br>
-        <small style="color: var(--hint);">Made with Nim. Generated: 2026-10-05 18:42:48 UTC</small>
+        <small style="color: var(--hint);">Made with Nim. Generated: 2026-12-16 16:42:03 UTC</small>
       </div>
     </div>
   </div>

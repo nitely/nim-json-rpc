@@ -39,27 +39,27 @@ nim	JrpcSys	private/jrpc_sys.html#JrpcSys	object JrpcSys		77
 nim	Reader	private/jrpc_sys.html#Reader.t,typeJrpcSys	template Reader(T`gensym1: type JrpcSys): type		78
 nim	Writer	private/jrpc_sys.html#Writer.t,typeJrpcSys	template Writer(T`gensym1: type JrpcSys): type		79
 nim	PreferredOutputType	private/jrpc_sys.html#PreferredOutputType.t,typeJrpcSys	template PreferredOutputType(T`gensym1: type JrpcSys): type		80
-nim	mimeType	private/jrpc_sys.html#mimeType.t,typeJrpcSys	template mimeType(T`gensym1: type JrpcSys): string		98
-nim	decode	private/jrpc_sys.html#decode.t,typeJrpcSys,JsonString,type,varargs[untyped]	template decode(Format: type JrpcSys; inputParam: JsonString; RecordType: type;\n       params: varargs[untyped]): auto		107
-nim	flavorUsesAutomaticObjectSerialization	private/jrpc_sys.html#flavorUsesAutomaticObjectSerialization.t,typeJrpcSys	template flavorUsesAutomaticObjectSerialization(_: type JrpcSys): bool		115
-nim	flavorOmitsOptionalFields	private/jrpc_sys.html#flavorOmitsOptionalFields.t,typeJrpcSys	template flavorOmitsOptionalFields(_: type JrpcSys): bool		116
-nim	flavorRequiresAllFields	private/jrpc_sys.html#flavorRequiresAllFields.t,typeJrpcSys	template flavorRequiresAllFields(_: type JrpcSys): bool		117
-nim	flavorAllowsUnknownFields	private/jrpc_sys.html#flavorAllowsUnknownFields.t,typeJrpcSys	template flavorAllowsUnknownFields(_: type JrpcSys): bool		118
-nim	flavorSkipNullFields	private/jrpc_sys.html#flavorSkipNullFields.t,typeJrpcSys	template flavorSkipNullFields(_: type JrpcSys): bool		119
-nim	flavorEnumRep	private/jrpc_sys.html#flavorEnumRep.t,typeJrpcSys	template flavorEnumRep(_: type JrpcSys): EnumRepresentation		122
-nim	flavorEnumRep	private/jrpc_sys.html#flavorEnumRep.t,typeJrpcSys,static[EnumRepresentation]	template flavorEnumRep(_: type JrpcSys; rep: static[EnumRepresentation])		125
+nim	mimeType	private/jrpc_sys.html#mimeType.t,typeJrpcSys	template mimeType(T`gensym1: type JrpcSys): string		96
+nim	decode	private/jrpc_sys.html#decode.t,typeJrpcSys,JsonString,type,varargs[untyped]	template decode(Format: type JrpcSys; inputParam: JsonString; RecordType: type;\n       params: varargs[untyped]): auto		98
+nim	flavorUsesAutomaticObjectSerialization	private/jrpc_sys.html#flavorUsesAutomaticObjectSerialization.t,typeJrpcSys	template flavorUsesAutomaticObjectSerialization(_: type JrpcSys): bool		106
+nim	flavorOmitsOptionalFields	private/jrpc_sys.html#flavorOmitsOptionalFields.t,typeJrpcSys	template flavorOmitsOptionalFields(_: type JrpcSys): bool		107
+nim	flavorRequiresAllFields	private/jrpc_sys.html#flavorRequiresAllFields.t,typeJrpcSys	template flavorRequiresAllFields(_: type JrpcSys): bool		108
+nim	flavorAllowsUnknownFields	private/jrpc_sys.html#flavorAllowsUnknownFields.t,typeJrpcSys	template flavorAllowsUnknownFields(_: type JrpcSys): bool		109
+nim	flavorSkipNullFields	private/jrpc_sys.html#flavorSkipNullFields.t,typeJrpcSys	template flavorSkipNullFields(_: type JrpcSys): bool		110
+nim	flavorEnumRep	private/jrpc_sys.html#flavorEnumRep.t,typeJrpcSys	template flavorEnumRep(_: type JrpcSys): EnumRepresentation		113
+nim	flavorEnumRep	private/jrpc_sys.html#flavorEnumRep.t,typeJrpcSys,static[EnumRepresentation]	template flavorEnumRep(_: type JrpcSys; rep: static[EnumRepresentation])		116
 nim	typeClassOrMemberAutoSerialize	private/jrpc_sys.html#typeClassOrMemberAutoSerialize,typeJrpcSys,,	proc typeClassOrMemberAutoSerialize(F: type JrpcSys; TC: distinct type;\n                               TM: distinct type): bool		53
 nim	typeAutoSerialize	private/jrpc_sys.html#typeAutoSerialize,typeJrpcSys,	proc typeAutoSerialize(F: type JrpcSys; TM: distinct type): bool		68
 nim	automaticSerialization	private/jrpc_sys.html#automaticSerialization.t,typeJrpcSys,,static[bool]	template automaticSerialization(F: type JrpcSys; T: distinct type; enable: static[bool])		19
 nim	automaticPrimitivesSerialization	private/jrpc_sys.html#automaticPrimitivesSerialization.t,typeJrpcSys,static[bool]	template automaticPrimitivesSerialization(F: type JrpcSys; enable: static[bool])		21
-nim	automaticBuiltinSerialization	private/jrpc_sys.html#automaticBuiltinSerialization.t,typeJrpcSys,static[bool]	template automaticBuiltinSerialization(F: type JrpcSys; enable: static[bool])		130
+nim	automaticBuiltinSerialization	private/jrpc_sys.html#automaticBuiltinSerialization.t,typeJrpcSys,static[bool]	template automaticBuiltinSerialization(F: type JrpcSys; enable: static[bool])		120
 nim	readValue	private/jrpc_sys.html#readValue.t,,ReqRespHeader	template readValue(r`gensym8: var Reader(JrpcSys); value`gensym8: var TT`gensym8)		180
 nim	readValue	private/jrpc_sys.html#readValue.t,,RequestRx	template readValue(r`gensym12: var Reader(JrpcSys); value`gensym12: var TT`gensym12)		181
 nim	readValue	private/jrpc_sys.html#readValue.t,,RequestRx2	template readValue(r`gensym16: var Reader(JrpcSys); value`gensym16: var TT`gensym16)		182
 nim	writeValue	private/jrpc_sys.html#writeValue.t,,ParamDescNamed	template writeValue(w`gensym20: var Writer(JrpcSys); value`gensym20: TT`gensym20)		184
 nim	writeValue	private/jrpc_sys.html#writeValue.t,,RequestTx	template writeValue(w`gensym24: var Writer(JrpcSys); value`gensym24: TT`gensym24)		185
 nim	writeValue	private/jrpc_sys.html#writeValue.t,,ResponseTx	template writeValue(w`gensym28: var Writer(JrpcSys); value`gensym28: TT`gensym28)		186
-nim	readValue	private/jrpc_sys.html#readValue.t,,ResponseError	template readValue(r`gensym32: var Reader(JrpcSys); value`gensym32: var TT`gensym32)		104
+nim	readValue	private/jrpc_sys.html#readValue.t,,ResponseError	template readValue(r`gensym32: var Reader(JrpcSys); value`gensym32: var TT`gensym32)		101
 nim	writeValue	private/jrpc_sys.html#writeValue.t,,ResponseError	template writeValue(w`gensym32: var Writer(JrpcSys); value`gensym32: TT`gensym32)		188
 nim	hash	private/jrpc_sys.html#hash,RequestId	proc hash(x: RequestId): hashes.Hash		195
 nim	`$`	private/jrpc_sys.html#$,RequestId	proc `$`(x: RequestId): string		203
@@ -74,19 +74,19 @@ nim	writeValue	private/jrpc_sys.html#writeValue,JsonWriter[JrpcSys],JsonRPC2	pro
 nim	readValue	private/jrpc_sys.html#readValue,JsonReader[JrpcSys],RequestId	proc readValue(r: var JsonReader[JrpcSys]; val: var RequestId)		262
 nim	writeValue	private/jrpc_sys.html#writeValue,JsonWriter[JrpcSys],RequestId	proc writeValue(w: var JsonWriter[JrpcSys]; val: RequestId)		276
 nim	readValue	private/jrpc_sys.html#readValue,JsonReader[JrpcSys],RequestParamsRx	proc readValue(r: var JsonReader[JrpcSys]; val: var RequestParamsRx)		283
-nim	writeValue	private/jrpc_sys.html#writeValue,JsonWriter[JrpcSys],RequestParamsTx	proc writeValue(w: var JsonWriter[JrpcSys]; val: RequestParamsTx)		304
-nim	readValue	private/jrpc_sys.html#readValue,JsonReader[JrpcSys],ResponseRx	proc readValue(r: var JsonReader[JrpcSys]; val: var ResponseRx)		315
-nim	readValue	private/jrpc_sys.html#readValue,JsonReader[JrpcSys],ResponseRx2	proc readValue(r: var JsonReader[JrpcSys]; val: var ResponseRx2)		327
-nim	readValue	private/jrpc_sys.html#readValue,JsonReader[JrpcSys],RequestBatchRx	proc readValue(r: var JsonReader[JrpcSys]; val: var RequestBatchRx)		361
-nim	readValue	private/jrpc_sys.html#readValue,JsonReader[JrpcSys],BidiMessage	proc readValue(r: var JsonReader[JrpcSys]; val: var BidiMessage)		404
-nim	readValue	private/jrpc_sys.html#readValue,JsonReader[JrpcSys],ResponseBatchRx	proc readValue(r: var JsonReader[JrpcSys]; val: var ResponseBatchRx)		461
-nim	toTx	private/jrpc_sys.html#toTx,RequestParamsRx	proc toTx(params: RequestParamsRx): RequestParamsTx		476
-nim	writeRequest	private/jrpc_sys.html#writeRequest.t,,string,RequestParamsTx,int	template writeRequest(writer: var JrpcSys.Writer; name: string; params: RequestParamsTx;\n             id: int)		486
-nim	writeNotification	private/jrpc_sys.html#writeNotification.t,,string,RequestParamsTx	template writeNotification(writer: var JrpcSys.Writer; name: string;\n                  params: RequestParamsTx)		493
-nim	withWriter	private/jrpc_sys.html#withWriter.t,typeJrpcSys,untyped,untyped	template withWriter(_: type JrpcSys; writer, body: untyped): seq[byte]		499
+nim	writeValue	private/jrpc_sys.html#writeValue,JsonWriter[JrpcSys],RequestParamsTx	proc writeValue(w: var JsonWriter[JrpcSys]; val: RequestParamsTx)		309
+nim	readValue	private/jrpc_sys.html#readValue,JsonReader[JrpcSys],ResponseRx	proc readValue(r: var JsonReader[JrpcSys]; val: var ResponseRx)		320
+nim	readValue	private/jrpc_sys.html#readValue,JsonReader[JrpcSys],ResponseRx2	proc readValue(r: var JsonReader[JrpcSys]; val: var ResponseRx2)		332
+nim	readValue	private/jrpc_sys.html#readValue,JsonReader[JrpcSys],RequestBatchRx	proc readValue(r: var JsonReader[JrpcSys]; val: var RequestBatchRx)		366
+nim	readValue	private/jrpc_sys.html#readValue,JsonReader[JrpcSys],BidiMessage	proc readValue(r: var JsonReader[JrpcSys]; val: var BidiMessage)		409
+nim	readValue	private/jrpc_sys.html#readValue,JsonReader[JrpcSys],ResponseBatchRx	proc readValue(r: var JsonReader[JrpcSys]; val: var ResponseBatchRx)		466
+nim	toTx	private/jrpc_sys.html#toTx,RequestParamsRx	proc toTx(params: RequestParamsRx): RequestParamsTx		481
+nim	writeRequest	private/jrpc_sys.html#writeRequest.t,,string,RequestParamsTx,int	template writeRequest(writer: var JrpcSys.Writer; name: string; params: RequestParamsTx;\n             id: int)		491
+nim	writeNotification	private/jrpc_sys.html#writeNotification.t,,string,RequestParamsTx	template writeNotification(writer: var JrpcSys.Writer; name: string;\n                  params: RequestParamsTx)		498
+nim	withWriter	private/jrpc_sys.html#withWriter.t,typeJrpcSys,untyped,untyped	template withWriter(_: type JrpcSys; writer, body: untyped): seq[byte]		504
 nimgrp	writevalue	private/jrpc_sys.html#writeValue-procs-all	proc		258
 nimgrp	meth	private/jrpc_sys.html#meth-procs-all	proc		217
 nimgrp	readvalue	private/jrpc_sys.html#readValue-procs-all	proc		242
-nimgrp	writevalue	private/jrpc_sys.html#writeValue-templates-all	template		117
-nimgrp	readvalue	private/jrpc_sys.html#readValue-templates-all	template		126
-nimgrp	flavorenumrep	private/jrpc_sys.html#flavorEnumRep-templates-all	template		122
+nimgrp	writevalue	private/jrpc_sys.html#writeValue-templates-all	template		114
+nimgrp	readvalue	private/jrpc_sys.html#readValue-templates-all	template		123
+nimgrp	flavorenumrep	private/jrpc_sys.html#flavorEnumRep-templates-all	template		113
